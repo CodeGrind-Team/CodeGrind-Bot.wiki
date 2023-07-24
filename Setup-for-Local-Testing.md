@@ -23,6 +23,6 @@ Here are the steps to create a testing version of the bot:
 
 ## Optional
 Running the database utils inside `/tests/database_utils`
-1. Within the root folder, run `/test/database_utils/<name_of_file>.py`
+1. Within a terminal inside the root folder, run `python tests/database_utils/<name_of_file>.py`
 2. Enter the required data asked in the terminal
 3. The util will run
