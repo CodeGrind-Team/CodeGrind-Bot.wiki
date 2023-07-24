@@ -19,11 +19,10 @@ Here are the steps to create a testing version of the bot:
 
 6. Install required libraries using `pip install -r requirements.txt`
 
-7. Run `python main.py`
+7. Run `python main.py`. Whilst the file is running, you will be able to run the bot commands on your server.
 
-For populating dummy users on a server to the MongoDB:
-1. Add the following to env
-> `SERVER_ID=<your_server_id>`  
-2. cd utils
-3. python dummyUserData.py
-4. Now can you test locally
+## Optional
+Running the database utils inside `/tests/database_utils`
+1. Within the root folder, run `/test/database_utils/<name_of_file>.py`
+2. Enter the required data asked in the terminal
+3. The util will run
