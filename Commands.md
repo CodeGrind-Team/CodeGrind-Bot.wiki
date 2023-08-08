@@ -1,9 +1,5 @@
 _When using a command with parameters, do not include the triangle <> brackets. e.g. if you wanted to add your account to the leaderboard, you would do_ `/add leetcode_username` _rather than_ `/add <leetcode_username>`
 
-See the [quick start](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start) to get started.
-
-See the [moderation guide](https://github.com/kevinjycui/Practice-Bot/wiki/Moderation) for server admins and moderators -->
-
 # General commands
 - `/help` Sends you a list of available commands
 
