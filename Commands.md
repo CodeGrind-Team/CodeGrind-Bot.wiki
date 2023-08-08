@@ -1,4 +1,4 @@
-_When using a command with parameters, do not include the triangle <> brackets. e.g. if you wanted to add your account to the leaderboard, you would do_ `/add username` _rather than_ `/add <username>`
+_When using a command with parameters, do not include the triangle <> brackets. e.g. if you wanted to add your account to the leaderboard, you would do_ `/add leetcode_username` _rather than_ `/add <leetcode_username>`
 
 See the [quick start](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start) to get started.
 
@@ -12,7 +12,7 @@ See the [moderation guide](https://github.com/kevinjycui/Practice-Bot/wiki/Moder
 -  `/add <leetcode_username> <include_url>` Adds your LeetCode account onto the corresponding server's leaderboard. 
 >    - `leetcode_username`: Your permanent LeetCode username.
 >    - `include_url` _(optional)_: Decide whether you want leaderboards in this server to include a hyperlink to your LeetCode profile or not. Default is 'True'.
-- `/update <include_url> <name>` Updates your account preferences for the corresponding server.
+- `/update <include_url>` Updates your account preferences for the corresponding server.
 >    - `include_url` _(optional)_: Decide whether you want leaderboards in this server to include a hyperlink to your LeetCode profile or not. Default is 'True'.
 - `/remove` Removes your LeetCode account from the corresponding server.
 
