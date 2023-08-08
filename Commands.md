@@ -11,11 +11,9 @@ See the [moderation guide](https://github.com/kevinjycui/Practice-Bot/wiki/Moder
 
 -  `/add <leetcode_username> <include_url>` Adds your LeetCode account onto the corresponding server's leaderboard. 
 >    - `leetcode_username`: Your permanent LeetCode username.
->    - `include_url` _(optional)_: 'yes' or 'no' if you want leaderboards in the corresponding server to include a hyperlink to your LeetCode profile or not. Default is 'yes'.
->    - `name` _(optional)_: Your preferred name to be displayed on the leaderboards in the corresponding server.
+>    - `include_url` _(optional)_: Decide whether you want leaderboards in this server to include a hyperlink to your LeetCode profile or not. Default is 'True'.
 - `/update <include_url> <name>` Updates your account preferences for the corresponding server.
->    - `include_url` _(optional)_: 'yes' or 'no' if you want leaderboards in the corresponding server to include a hyperlink to your LeetCode profile or not. Default is 'yes'.
->    - `name` _(optional)_: Your preferred name to be displayed on the leaderboards in the corresponding server.
+>    - `include_url` _(optional)_: Decide whether you want leaderboards in this server to include a hyperlink to your LeetCode profile or not. Default is 'True'.
 - `/remove` Removes your LeetCode account from the corresponding server.
 
 ## Leaderboard
@@ -35,7 +33,8 @@ Note: stats for `daily` and `weekly` will only be calculated after an account is
 ## Statistics
 
 - `/stats <leetcode_username>` Returns the statistics of your or someone else's LeetCode account.
->    - `leetcode_username` _(optional)_: A LeetCode username. Default is your connected LeetCode account.
+>    - `user` _(optional)_: A user from the server. Default is your account.
+>    - `display_publicly` _(optional)_: Whether you want everyone in the server to see the stats. Default is 'False'.
 
 ## Questions
 
