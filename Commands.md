@@ -30,7 +30,7 @@ Note: stats for `daily` and `weekly` will only be calculated after an account is
 
 - `/stats <leetcode_username> <display_publicly>` Returns the statistics of your or someone else's LeetCode account.
 >    - `user` _(optional)_: A user from the server. Default is your account.
->    - `display_publicly` _(optional)_: Whether you want everyone in the server to see the stats. Default is 'False'.
+>    - `display_publicly` _(optional)_: Whether you want everyone in the server to see the stats. Default is 'True'.
 
 ## Questions
 
