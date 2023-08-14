@@ -15,8 +15,8 @@ Here are the steps to create a testing version of the bot:
 > `BROWSER_EXECUTABLE_PATH=<path_to_chrome_executable>`  
 > `PRODUCTION=False`  
 > `UPDATE_STATS_ON_START=False`  
-> `DAILY_RESET=False`  
-> `WEEKLY_RESET=False`  
+> `DAILY_RESET_ON_START=False`  
+> `WEEKLY_RESET_ON_START=False`  
 
 6. Setup a virtual environment (https://docs.python.org/3/library/venv.html)
 
