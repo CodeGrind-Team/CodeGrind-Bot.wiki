@@ -18,11 +18,13 @@ Here are the steps to create a testing version of the bot:
 > `DAILY_RESET_ON_START=False`  
 > `WEEKLY_RESET_ON_START=False`  
 
-6. Setup a virtual environment (https://docs.python.org/3/library/venv.html)
+6. Install and use python version `3.11` or higher.
 
-7. Install required libraries using `pip install -r requirements.txt`
+7. Setup a virtual environment (https://docs.python.org/3/library/venv.html)
 
-8. Run `python main.py`. Whilst the file is running, you will be able to run the bot commands on your server.
+8. Install required libraries using `pip install -r requirements.txt`
+
+9. Run `python main.py`. Whilst the file is running, you will be able to run the bot commands on your server.
 
 ## Optional
 Running the database utils inside `/tests/database_utils`
