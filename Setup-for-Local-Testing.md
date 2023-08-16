@@ -5,7 +5,7 @@ Here are the steps to create a testing version of the bot:
 
 2. Add bot by adding your application's client id to this link `https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&permissions=8`, then press on the link to add it to your selected server.
 
-3. Create a MongoDB database (https://www.mongodb.com/)
+3. Create a MongoDB database (https://www.mongodb.com/), get MongoDB URI (connection string), and add your IP address to the IP access list inside the network access tab.
 
 4. Make sure you first have chrome installed on your computer. Find the path to your chrome executable. On Windows, find the path to `chrome.exe` such as `C:/Users/UserName/AppDataLocal/Google/Chrome/chrome.exe`. In a Linux distro, it may be something like `/usr/bin/chromium-browser`. Make sure that you convert all `\` to `/` in the path. This path is needed for /stats to work.
 
