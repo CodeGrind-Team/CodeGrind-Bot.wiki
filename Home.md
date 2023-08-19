@@ -1,23 +1,81 @@
-Welcome to the CodeGrind Bot wiki!
+## Getting Started
 
-## Pages
+To set up a testing version of the bot, you need to follow the steps ahead:
 
-- [Commands](https://github.com/CodeGrind-Team/CodeGrind-Bot/wiki/Commands)
-- [Setup for Local Testing](https://github.com/CodeGrind-Team/CodeGrind-Bot/wiki/Setup-for-Local-Testing)
+### Initial Setup
 
-# CodeGrind-Bot
+1. **Create a Discord application:** Visit [Discord developers applications](https://discord.com/developers/applications) and create an application.
 
-Get ready for an epic coding showdown with the CodeGrind Bot! Compare daily, weekly and all-time stats and conquer LeetCode together in the ultimate quest for coding glory.
+2. **Add bot:** Substitute `<YOUR_BOT_CLIENT_ID>` with your application's client id in the link below and press the link to add it to your selected server.
 
-[⚔️ Invite me to your server!](https://discord.com/api/oauth2/authorize?client_id=1059122559066570885&permissions=397284604928&scope=bot%20applications.commands)
+```
+https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&permissions=8
+```
 
-## Tools
+### Database and Browser Configuration
 
-- discord.py
-- [LeetCode API](https://leetcode.com/graphql)
+3. **Create a MongoDB database:** Go to [MongoDB](https://www.mongodb.com/), create a database, get the MongoDB URI (connection string), and add your IP address to the IP access list in the network access tab.
 
-\*_Not affiliated with LeetCode. LeetCode API is only used as a tool for this bot._
+4. **Install Chrome:** Chrome needs to be installed on your local machine. Identify the path to your chrome executable. For example, on Windows, it might be `C:/Users/UserName/AppDataLocal/Google/Chrome/chrome.exe`, whereas on Linux, it might be `/usr/bin/chromium-browser`. Remember to convert all backslashes (`\`) to forward slashes (`/`). This path will be used for executing the `/stats` command.
 
-## Contributions
+5. **Create a .env file:** Within the project's root directory, create a `.env` file and add the environment variables given below. Replace `<your_discord_bot_token>`, `<your_mongodb_uri>`, and `<path_to_chrome_executable>` with your specific values.
 
-Contributions are welcomed and encouraged!
+   ```
+   TOKEN=<your_discord_bot_token>
+   MONGODB_URI=<your_mongodb_uri>
+   BROWSER_EXECUTABLE_PATH=<path_to_chrome_executable>
+   PRODUCTION=False
+   UPDATE_STATS_ON_START=False
+   DAILY_RESET_ON_START=False
+   WEEKLY_RESET_ON_START=False
+   ```
+
+### Virtual Environment Setup
+
+6. **Python version:** Ensure Python version `3.11` or higher is installed on your computer.
+
+7. **Setup a virtual environment:** Install the Python `venv` module and set up a virtual environment. [Here](https://docs.python.org/3/library/venv.html) are the instructions for setting up a Python's virtual environment.
+
+   To activate the virtual environment, navigate to the directory where the virtual environment is located and run the following commands:
+
+   - For Windows:
+
+     ```
+     .\env\Scripts\activate
+     ```
+
+   - For Unix or macOS:
+
+     ```
+     source env/bin/activate
+     ```
+
+8. **Install required libraries:** With the virtual environment activated, install all the necessary libraries using the following pip command:
+
+   ```
+   pip install -r requirements.txt
+   ```
+
+### Running the Bot
+
+9. **Run the bot:** With all the setup complete, run the following command:
+
+   ```
+   python main.py
+   ```
+
+   Whilst the program is running, you should now be able to execute bot commands on your server.
+
+### (Optional) Run Database Utils
+
+If you wish to run the database utils inside `/tests/database_utils`, follow the steps below:
+
+1. Open a terminal inside the root folder and run the following command:
+
+   ```
+   python tests/database_utils/<name_of_file>.py
+   ```
+
+2. Provide the required data asked in the terminal.
+
+3. The util should now run successfully.
