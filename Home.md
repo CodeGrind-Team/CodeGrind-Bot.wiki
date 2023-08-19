@@ -1,81 +1,88 @@
-## Getting Started
+<br/>
+<p align="center">
+  <a href="https://github.com/CodeGrind-Team/CodeGrind-Bot">
+    <img src="images/logo.png" alt="Logo" width="80" height="80">
+  </a>
 
-To set up a testing version of the bot, you need to follow the steps ahead:
+  <h3 align="center">CodeGrind Bot</h3>
 
-### Initial Setup
+  <p align="center">
+    Get ready for an epic coding showdown with the CodeGrind Bot! Compare daily, weekly and all-time stats and conquer LeetCode together in the ultimate quest for coding glory.
+    <br/>
+    <br/>
+    <a href="https://discord.com/api/oauth2/authorize?client_id=1059122559066570885&permissions=947510175826&scope=bot%20applications.commands"><strong>Invite Me To Your Server »</strong></a>
+    <br/>
+    <br/>
+    <a href="https://github.com/CodeGrind-Team/CodeGrind-Bot/wiki/commands">View Full List of Commands</a>
+    .
+    <a href="https://github.com/CodeGrind-Team/CodeGrind-Bot/issues">Report Bug</a>
+    .
+    <a href="https://github.com/CodeGrind-Team/CodeGrind-Bot/issues">Request Feature</a>
+  </p>
+</p>
 
-1. **Create a Discord application:** Visit [Discord developers applications](https://discord.com/developers/applications) and create an application.
+![Contributors](https://img.shields.io/github/contributors/CodeGrind-Team/CodeGrind-Bot?color=dark-green) ![Issues](https://img.shields.io/github/issues/CodeGrind-Team/CodeGrind-Bot) ![License](https://img.shields.io/github/license/CodeGrind-Team/CodeGrind-Bot)
 
-2. **Add bot:** Substitute `<YOUR_BOT_CLIENT_ID>` with your application's client id in the link below and press the link to add it to your selected server.
+## Table Of Contents
 
-```
-https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&permissions=8
-```
+- [Table Of Contents](#table-of-contents)
+- [About The Project](#about-the-project)
+- [Built With](#built-with)
+- [Contributing](#contributing)
+  - [Creating A Pull Request](#creating-a-pull-request)
+  - [Setting up a Testing Version of the Bot](#setting-up-a-testing-version-of-the-bot)
+- [License](#license)
+- [Acknowledgements](#acknowledgements)
 
-### Database and Browser Configuration
+## About the Project
 
-3. **Create a MongoDB database:** Go to [MongoDB](https://www.mongodb.com/), create a database, get the MongoDB URI (connection string), and add your IP address to the IP access list in the network access tab.
+CodeGrind Bot is a Discord bot designed for LeetCode enthusiasts. Using the LeetCode API, it allows users to track and compare your coding stats for daily, weekly, and all-time periods, promoting friendly competition and continuous skill progression.
 
-4. **Install Chrome:** Chrome needs to be installed on your local machine. Identify the path to your chrome executable. For example, on Windows, it might be `C:/Users/UserName/AppDataLocal/Google/Chrome/chrome.exe`, whereas on Linux, it might be `/usr/bin/chromium-browser`. Remember to convert all backslashes (`\`) to forward slashes (`/`). This path will be used for executing the `/stats` command.
+Created with discord.py, CodeGrind Bot transforms your programming journey into an inclusive, interactive, and engaging experience. It's an open-source project, making contributions from anyone in the community more than welcome - your input can help it grow, improving its capabilities and user-friendliness.
 
-5. **Create a .env file:** Within the project's root directory, create a `.env` file and add the environment variables given below. Replace `<your_discord_bot_token>`, `<your_mongodb_uri>`, and `<path_to_chrome_executable>` with your specific values.
+Please note: while the bot uses the LeetCode API for data, it's not officially affiliated with LeetCode. Proper respect for the copyrights and terms of use of LeetCode is expected from all users.
 
-   ```
-   TOKEN=<your_discord_bot_token>
-   MONGODB_URI=<your_mongodb_uri>
-   BROWSER_EXECUTABLE_PATH=<path_to_chrome_executable>
-   PRODUCTION=False
-   UPDATE_STATS_ON_START=False
-   DAILY_RESET_ON_START=False
-   WEEKLY_RESET_ON_START=False
-   ```
+Join us on this coding showdown. Invite CodeGrind bot to your server today, and let the coding quest begin!
 
-### Virtual Environment Setup
+## Built with
 
-6. **Python version:** Ensure Python version `3.11` or higher is installed on your computer.
+CodeGrind Bot makes use of several libraries. Key dependencies include:
 
-7. **Setup a virtual environment:** Install the Python `venv` module and set up a virtual environment. [Here](https://docs.python.org/3/library/venv.html) are the instructions for setting up a Python's virtual environment.
+1. [**discord.py**](https://discordpy.readthedocs.io/en/stable/): A modern, Pythonic library utilized for interactive handling of the Discord API.
 
-   To activate the virtual environment, navigate to the directory where the virtual environment is located and run the following commands:
+2. [**topggpy**](https://docs.top.gg/): The official Python library that allows CodeGrind Bot to interact effectively with the top.gg API.
 
-   - For Windows:
+3. [**Beanie ODM**](https://beanie-odm.dev/): An asynchronous Python object-document mapper (ODM) for MongoDB. Data models are based on Pydantic.
 
-     ```
-     .\env\Scripts\activate
-     ```
+4. [**MongoDB**](https://www.mongodb.com/): An open-source, document-oriented NoSQL database known for handling high volume data storage.
 
-   - For Unix or macOS:
+Each of these components is crucial in ensuring the smooth operation, efficiency, and utility of CodeGrind Bot.
 
-     ```
-     source env/bin/activate
-     ```
+## Contributing
 
-8. **Install required libraries:** With the virtual environment activated, install all the necessary libraries using the following pip command:
+Contributions are what make the open source community such an amazing place to be learn, inspire, and create. Any contributions you make are **greatly appreciated**.
 
-   ```
-   pip install -r requirements.txt
-   ```
+- If you have suggestions, feel free to [open an issue](https://github.com/CodeGrind-Team/CodeGrind-Bot/issues/new) to discuss it, or directly create a pull request.
+- Create an individual PR for each suggestion.
+- Please also read through the [Code Of Conduct](https://github.com/CodeGrind-Team/CodeGrind-Bot/blob/main/CODE_OF_CONDUCT.md).
 
-### Running the Bot
+### Creating a Pull Request
 
-9. **Run the bot:** With all the setup complete, run the following command:
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-   ```
-   python main.py
-   ```
+### Setting Up a Testing Version of the Bot
 
-   Whilst the program is running, you should now be able to execute bot commands on your server.
+The steps for setting up a testing version of the bot can be found in our [Setup for Local Testing](https://github.com/CodeGrind-Team/CodeGrind-Bot/wiki/Setup-for-Local-Testing) wiki page.
 
-### (Optional) Run Database Utils
+## License
 
-If you wish to run the database utils inside `/tests/database_utils`, follow the steps below:
+Distributed under the GPL-3.0 License. See [LICENSE](https://github.com/CodeGrind-Team/CodeGrind-Bot/blob/main/LICENSE) for more information.
 
-1. Open a terminal inside the root folder and run the following command:
+## Acknowledgements
 
-   ```
-   python tests/database_utils/<name_of_file>.py
-   ```
-
-2. Provide the required data asked in the terminal.
-
-3. The util should now run successfully.
+- [ReadME-Generator](https://github.com/ShaanCoding/ReadME-Generator)
+- [ImgShields](https://shields.io/)
