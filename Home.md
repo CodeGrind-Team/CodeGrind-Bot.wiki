@@ -21,11 +21,11 @@
 
 ## Table Of Contents
 
-- [Table Of Contents](#table-of-contents)
-- [About The Project](#about-the-project)
-- [Built With](#built-with)
+- [Table of Contents](#table-of-contents)
+- [About the Project](#about-the-project)
+- [Built with](#built-with)
 - [Contributing](#contributing)
-  - [Creating A Pull Request](#creating-a-pull-request)
+  - [Creating a Pull Request](#creating-a-pull-request)
   - [Setting up a Testing Version of the Bot](#setting-up-a-testing-version-of-the-bot)
 - [License](#license)
 - [Acknowledgements](#acknowledgements)
@@ -70,7 +70,7 @@ Contributions are what make the open source community such an amazing place to b
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-### Setting Up a Testing Version of the Bot
+### Setting up a Testing Version of the Bot
 
 The steps for setting up a testing version of the bot can be found in our [Setup for Local Testing](https://github.com/CodeGrind-Team/CodeGrind-Bot/wiki/Setup-for-Local-Testing) wiki page.
 
