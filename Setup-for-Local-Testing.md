@@ -1,33 +1,81 @@
-# Steps
-Here are the steps to create a testing version of the bot:
+## Getting Started
 
-1. Create a discord application (https://discord.com/developers/applications)
+To set up a testing version of the bot, you need to follow the steps ahead:
 
-2. Add bot by adding your application's client id to this link `https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&permissions=8`, then press on the link to add it to your selected server.
+### Initial Setup
 
-3. Create a MongoDB database (https://www.mongodb.com/), get the MongoDB URI (connection string), and add your IP address to the IP access list inside the network access tab.
+1. **Create a Discord application:** Visit [Discord developers applications](https://discord.com/developers/applications) and create an application.
 
-4. Make sure you first have chrome installed on your computer. Find the path to your chrome executable. On Windows, find the path to `chrome.exe` such as `C:/Users/UserName/AppDataLocal/Google/Chrome/chrome.exe`. In a Linux distro, it may be something like `/usr/bin/chromium-browser`. Make sure that you convert all `\` to `/` in the path. This path is needed for /stats to work.
+2. **Add bot:** Substitute `<YOUR_BOT_CLIENT_ID>` with your application's client id in the link below and press the link to add it to your selected server.
 
-5. Create a .env file within the root of the project and add these environment variables. Insert your Discord Bot Token (client secret) and MongoDB URI (connection string) into the specified environment variables
-> `TOKEN=<your_discord_bot_token>`  
-> `MONGODB_URI=<your_mongodb_uri>`  
-> `BROWSER_EXECUTABLE_PATH=<path_to_chrome_executable>`  
-> `PRODUCTION=False`  
-> `UPDATE_STATS_ON_START=False`  
-> `DAILY_RESET_ON_START=False`  
-> `WEEKLY_RESET_ON_START=False`  
+```
+https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&permissions=8
+```
 
-6. Install and use python version `3.11` or higher.
+### Database and Browser Configuration
 
-7. Setup a virtual environment (https://docs.python.org/3/library/venv.html)
+3. **Create a MongoDB database:** Go to [MongoDB](https://www.mongodb.com/), create a database, get the MongoDB URI (connection string), and add your IP address to the IP access list in the network access tab.
 
-8. Install required libraries using `pip install -r requirements.txt`
+4. **Install Chrome:** Chrome needs to be installed on your local machine. Identify the path to your chrome executable. For example, on Windows, it might be `C:/Users/UserName/AppDataLocal/Google/Chrome/chrome.exe`, whereas on Linux, it might be `/usr/bin/chromium-browser`. Remember to convert all backslashes (`\`) to forward slashes (`/`). This path will be used for executing the `/stats` command.
 
-9. Run `python main.py`. Whilst the file is running, you will be able to run the bot commands on your server.
+5. **Create a .env file:** Within the project's root directory, create a `.env` file and add the environment variables given below. Replace `<your_discord_bot_token>`, `<your_mongodb_uri>`, and `<path_to_chrome_executable>` with your specific values.
 
-## Optional
-Running the database utils inside `/tests/database_utils`
-1. Within a terminal inside the root folder, run `python tests/database_utils/<name_of_file>.py`
-2. Enter the required data asked in the terminal
-3. The util will run
+   ```
+   TOKEN=<your_discord_bot_token>
+   MONGODB_URI=<your_mongodb_uri>
+   BROWSER_EXECUTABLE_PATH=<path_to_chrome_executable>
+   PRODUCTION=False
+   UPDATE_STATS_ON_START=False
+   DAILY_RESET_ON_START=False
+   WEEKLY_RESET_ON_START=False
+   ```
+
+### Virtual Environment Setup
+
+6. **Python version:** Ensure Python version `3.11` or higher is installed on your computer.
+
+7. **Setup a virtual environment:** Install the Python `venv` module and set up a virtual environment. [Here](https://docs.python.org/3/library/venv.html) are the instructions for setting up a Python's virtual environment.
+
+   To activate the virtual environment, navigate to the directory where the virtual environment is located and run the following commands:
+
+   - For Windows:
+
+     ```
+     .\env\Scripts\activate
+     ```
+
+   - For Unix or macOS:
+
+     ```
+     source env/bin/activate
+     ```
+
+8. **Install required libraries:** With the virtual environment activated, install all the necessary libraries using the following pip command:
+
+   ```
+   pip install -r requirements.txt
+   ```
+
+### Running the Bot
+
+9. **Run the bot:** With all the setup complete, run the following command:
+
+   ```
+   python main.py
+   ```
+
+   Whilst the program is running, you should now be able to execute bot commands on your server.
+
+### (Optional) Run Database Utils
+
+If you wish to run the database utils inside `/tests/database_utils`, follow the steps below:
+
+1. Open a terminal inside the root folder and run the following command:
+
+   ```
+   python tests/database_utils/<name_of_file>.py
+   ```
+
+2. Provide the required data asked in the terminal.
+
+3. The util should now run successfully.
