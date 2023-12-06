@@ -68,12 +68,12 @@ https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&pe
 
 ### (Optional) Run Database Utils
 
-If you wish to run the database utils inside `/tests/database_utils`, follow the steps below:
+If you wish to run the database utils inside `/automations/database_utils`, follow the steps below:
 
 1. Open a terminal inside the root folder and run the following command:
 
    ```
-   python tests/database_utils/<name_of_file>.py
+   python automations/database_utils/<name_of_file>.py
    ```
 
 2. Provide the required data asked in the terminal.
