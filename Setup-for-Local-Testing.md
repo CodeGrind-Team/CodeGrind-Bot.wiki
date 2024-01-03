@@ -9,6 +9,7 @@ To set up a testing version of the bot, you need to follow the steps ahead:
 2. **Add bot:** Substitute `<YOUR_BOT_CLIENT_ID>` with your application's client id in the link below and press the link to add it to your selected server.
 
 ```
+Make sure to also select all the 'Privileged Gateway Intents' on the Bot page.
 https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&permissions=8
 ```
 
