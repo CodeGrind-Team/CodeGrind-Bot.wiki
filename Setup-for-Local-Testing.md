@@ -22,13 +22,12 @@ https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&pe
 5. **Create a .env file:** Within the project's root directory, create a `.env` file and add the environment variables given below. Replace `<your_discord_bot_token>`, `<your_mongodb_uri>`, and `<path_to_chrome_executable>` with your specific values.
 
    ```
-   TOKEN=<your_discord_bot_token>
+   DISCORD_TOKEN=<your_discord_bot_token>
    MONGODB_URI=<your_mongodb_uri>
+   TOPGG_TOKEN=null
    BROWSER_EXECUTABLE_PATH=<path_to_chrome_executable>
+   LOGGING_CHANNEL_ID=<the_channel_id_to_log_to>
    PRODUCTION=False
-   UPDATE_STATS_ON_START=False
-   DAILY_RESET_ON_START=False
-   WEEKLY_RESET_ON_START=False
    ```
 
 ### Virtual Environment Setup
@@ -66,17 +65,3 @@ https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&pe
    ```
 
    Whilst the program is running, you should now be able to execute bot commands on your server.
-
-### (Optional) Run Database Utils
-
-If you wish to run the database utils inside `/automations/database_utils`, follow the steps below:
-
-1. Open a terminal inside the root folder and run the following command:
-
-   ```
-   python automations/database_utils/<name_of_file>.py
-   ```
-
-2. Provide the required data asked in the terminal.
-
-3. The util should now run successfully.
