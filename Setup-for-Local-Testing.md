@@ -27,7 +27,7 @@ https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&pe
    TOPGG_TOKEN=null
    BROWSER_EXECUTABLE_PATH=<path_to_chrome_executable>
    LOGGING_CHANNEL_ID=<the_channel_id_to_log_to>
-   DEVELOPER_ID=<your_discord_account_id>
+   DEVELOPER_DISCORD_ID=<your_discord_account_id>
    PRODUCTION=False
    ```
 
