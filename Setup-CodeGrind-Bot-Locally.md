@@ -67,5 +67,6 @@ https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&pe
    
    > The first time you run the bot, you will also need to write and send a message within a channel in the server your local bot is in that pings your bot and says "sync" (e.g. "`@CodeGrind Bot` sync") in order to sync and see all of your bot's commands. 
    > This only needs to be done when the bot is setup initially, or when new commands are implemented.
+   > After you've synced the commands, make sure to restart Discord.
    
    Whilst the program is running, you should now be able to execute bot commands on your server.
