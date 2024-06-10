@@ -36,6 +36,7 @@ https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&pe
 6. **Python version:** Ensure Python version `3.11` is installed on your computer.
 
 7. **Setup a virtual environment:** Install the Python `venv` module and set up a virtual environment. [Here](https://docs.python.org/3/library/venv.html) are the instructions for setting up a Python's virtual environment.
+> Make sure to call your virtual environment either `.venv` or `venv` when creating it, so that it is correctly ignored and not added to your commits.
 
    To activate the virtual environment, navigate to the directory where the virtual environment is located and run the following commands:
 
