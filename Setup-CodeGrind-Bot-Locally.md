@@ -63,7 +63,7 @@ https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&pe
 9. **Run the bot:** With all the setup complete, run the following command:
 
    ```
-   python main.py
+   python -m src.main
    ```
    
    > The first time you run the bot, you will also need to write and send a message within a channel in the server your local bot is in that pings your bot and says "sync" (e.g. "`@CodeGrind Bot` sync") in order to sync and see all of your bot's commands. 
