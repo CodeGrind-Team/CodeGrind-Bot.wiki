@@ -60,7 +60,7 @@ https://discord.com/oauth2/authorize?client_id=<YOUR_BOT_CLIENT_ID>&scope=bot&pe
 
 ### Running the Bot
 
-9. **Run the bot:** With all the setup complete, run the following command:
+9. **Run the bot:** With all the setup complete, run the following command (from the root directory of the project):
 
    ```
    python -m src.main
